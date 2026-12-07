@@ -132,7 +132,7 @@ export default function WakaStats({ onBack }: WakaStatsProps) {
           >
             cd ..
           </span>
-          <span style={{ color: '#666', marginLeft: '8px' }}>/wakatime-analytics</span>
+          <span style={{ color: '#666', marginLeft: '8px' }}>/code-analytics</span>
         </div>
       </div>
       
