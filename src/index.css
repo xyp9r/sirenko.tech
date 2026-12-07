@@ -291,7 +291,7 @@ a, .email-btn, .menu-list li {
   color: #aaa;
 }
 
-/* --- 8. БЛОКИ СПОТИФАЙ И АКТИВНОСТЬ --- */
+/* --- 8. БЛОКИ SYSINFO И АКТИВНОСТЬ --- */
 .status-blocks {
   display: flex;
   gap: 20px;
@@ -316,8 +316,8 @@ a, .email-btn, .menu-list li {
   min-height: 80px;
 }
 
-/* Квадрат для обложки трека */
-.album-cover, .game-cover {
+/* Квадрат для иконки sysinfo */
+.sysinfo-icon, .game-cover {
   width: 50px;
   height: 50px;
   background-color: #111;
@@ -325,13 +325,23 @@ a, .email-btn, .menu-list li {
   flex-shrink: 0;
 }
 
-.track-info {
+.sysinfo-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4caf50;
+  border-color: #4caf50;
+  background-color: rgba(76, 175, 80, 0.05);
+  transition: all 0.5s ease;
+}
+
+.sysinfo-info {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
 
-.track-name {
+.sysinfo-title {
   color: #fff;
   font-size: 14px;
   display: flex;
@@ -345,7 +355,7 @@ a, .email-btn, .menu-list li {
   font-size: 12px;
 }
 
-.track-artist {
+.sysinfo-specs {
   color: #666;
   font-size: 11px;
 }
@@ -353,29 +363,6 @@ a, .email-btn, .menu-list li {
 .game.info {
   color: #666;
   font-size: 13px;
-}
-
-/* --- 9. АНИМАЦИИ И СПОТИФАЙ --- */
-.album-cover {
-  background-size: cover;
-  background-position: center;
-  border: 1px dashed #333;
-}
-
-/* Анимация пульсации для играющего трека */
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
-}
-
-.is-playing .green-bars {
-  color: #4caf50;
-  animation: blink 1.2s infinite;
-}
-
-.is-paused .green-bars {
-  color: #555;
-  animation: none;
 }
 
 /* --- 10. WAKATIME БЛОК --- */
@@ -523,7 +510,7 @@ a, .email-btn, .menu-list li {
     margin: 0 auto; /* Центрируем саму фотку */
   }
 
-  /* 3. Ставим блоки Spotify и WakaTime друг под друга */
+  /* 3. Ставим блоки SysInfo и WakaTime друг под друга */
   .status-blocks {
     flex-direction: column !important;
     gap: 15px;
@@ -659,41 +646,6 @@ a, .email-btn, .menu-list li {
 @keyframes blink {
   0% , 100% { opacity: 1; }
   50% { opacity: 0; }
-}
-
-/* ЭКВАЛАЙЗЕР ДЛЯ ПЛЕЕРА */
-
-.equalizer {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 2px;
-  height: 12px;
-}
-
-.equalizer .bar {
-  width: 3px;
-  background-color: #555; /* серый цвет когда музыка на паузе */
-  border-radius: 1px;
-  transform-origin: bottom;
-}
-
-.is-playing .equalizer .bar {
-  background-color: #4caf50;
-  animation: bounce 1s infinite ease-in-out;
-}
-
-.is-playing .equalizer .bar1 { height: 60%; animation-delay: 0.1s; }
-.is-playing .equalizer .bar2 { height: 100%; animation-delay: 0.3s; }
-.is-playing .equalizer .bar3 { height: 80%; animation-delay: 0s; }
-
-.is-paused .equalizer .bar {
-  height: 30%;
-  animation: none;
-}
-
-@keyframes bounce {
-  0%, 100% { transform: scaleY(0.4); }
-  50% { transform: scaleY(1); }
 }
 
 /* --- УБИВАЕМ СИСТЕМНЫЙ КУРСОР ---*/
@@ -849,11 +801,11 @@ html, body, *, *::before, *::after {
     100% { opacity: 0.4; text-shadow: 0 0 0 rgba(76, 175, 80, 0); }
 }
 
-.music-clickable-box {
-  transition: background-color 0.2 ease, transform 0.1s ease;
+.sysinfo-box {
+  transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
-.music-clickable-box:hover {
+.sysinfo-box:hover {
   background-color: rgba(76, 175, 80, 0.05);
   transform: translateY(-2px);
 }

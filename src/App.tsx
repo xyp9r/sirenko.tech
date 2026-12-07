@@ -5,7 +5,7 @@ import ViewCounter from './components/ViewCounter';
 import Matrix from './components/Matrix';
 import TypingText from './components/TypingText';
 import CustomCursor from './components/CustomCursor';
-import SpotifyWidget from './components/SpotifyWidget';
+import SysInfoWidget from './components/SysInfoWidget';
 import WakaTimeWidget from './components/WakaTimeWidget';
 import TelegramStatus from './components/TelegramStatus';
 import DiscordStatus from './components/DiscordStatus';
@@ -128,9 +128,9 @@ export default function App() {
             <EmailWidget />
           </ul>
 
-          {/* ВИДЖЕТЫ (Spotify & Wakatime) */}
+          {/* ВИДЖЕТЫ (SysInfo & Wakatime) */}
           <div className="status-blocks mt-40">
-            <SpotifyWidget />
+            <SysInfoWidget />
             {/* Добавляем пропс onOpenStats */}
             <WakaTimeWidget onOpenStats={() => setCurrentPage('wakastats')} />
           </div>
