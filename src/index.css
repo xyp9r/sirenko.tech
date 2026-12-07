@@ -141,7 +141,7 @@ a, .email-btn, .menu-list li {
 }
 
 .image-placeholder img:hover {
-  filter: grayscale(0%) contrast(100%);
+  filter: grayscale(0%) contrast(200%);
 }
 
 .bio-text {
