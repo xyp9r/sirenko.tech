@@ -18,7 +18,7 @@ export default function SysInfoWidget() {
 						<span className="green-bars">&gt;&gt;</span> macbook pro 14&quot;
 					</div>
 					<div className="sysinfo-specs">
-						m1 pro / 32gb ram / 512gb ssd
+						m1 pro / 32gb ram / kitty / zsh
 					</div>
 				</div>
 			</div>
